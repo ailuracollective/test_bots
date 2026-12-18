@@ -8,6 +8,9 @@
 #
 # Keep the `ai:` family here: it describes this project's automation state and
 # is not part of the organization's shared label set.
+#
+# Keep colors quoted: a value like "5319E7" is a valid hex color, but unquoted
+# it parses as a YAML float and the label-sync action rejects it.
 
 # The `:` separator is the organization convention. Keep the old `/` names as
 # aliases so existing issue and pull request associations survive the rename.
